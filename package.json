@@ -1,0 +1,9 @@
+{
+  "name": "interview-sprint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A focused hands-on interview prep web app for full-stack developer and application support roles.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

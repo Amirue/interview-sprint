@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img" aria-label="Interview Sprint">
+  <defs>
+    <linearGradient id="markBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b3c31"/>
+      <stop offset="0.55" stop-color="#0f5c4b"/>
+      <stop offset="1" stop-color="#177560"/>
+    </linearGradient>
+    <linearGradient id="markGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4d995"/>
+      <stop offset="1" stop-color="#d2a54a"/>
+    </linearGradient>
+  </defs>
+  <rect width="280" height="280" rx="68" fill="url(#markBg)"/>
+  <circle cx="140" cy="140" r="88" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="10"/>
+  <path d="M58 176 L104 118 L136 156 L168 110 L224 178" fill="none" stroke="url(#markGold)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="224" cy="80" r="18" fill="url(#markGold)"/>
+  <text x="320" y="88" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#8a641b">PREP · PRACTISE · PERFORM</text>
+  <text x="316" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700" fill="#0f3d33">Interview</text>
+  <text x="316" y="226" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700" font-style="italic" fill="#0f5c4b">Sprint</text>
+</svg>
